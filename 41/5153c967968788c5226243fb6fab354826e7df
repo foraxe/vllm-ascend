@@ -19,6 +19,7 @@ tests/ut/kv_offload/mooncake_v2/test_pull_worker.py
   s_480f842b4b95f0::t_171d27ed2a85d0 2467,2471-2474
   s_480f842b4b95f0::t_4c9beb2e49ab81 2549-2642
   s_480f842b4b95f0::t_f33fb3f14896e1 2643-2685
+  s_480f842b4b95f0::t_f6451a1bbb4d6b 2443-2444
 vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
   s_480f842b4b95f0::t_b086a865f9adfe 479
   s_480f842b4b95f0::t_b3bbd2dbd6e676 407
