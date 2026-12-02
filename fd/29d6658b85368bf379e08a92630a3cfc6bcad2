@@ -5,6 +5,7 @@ vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
   s_963f283fefd5c9::t_8e28bb77515e91 423,428-434
   s_963f283fefd5c9::t_2bee37005db323 529-532
   s_963f283fefd5c9::t_03c7276f921e68 435
+  s_963f283fefd5c9::t_07f40fad8fbe8e 253-255
 tests/ut/models/test_engram_shared_pool.py
   s_963f283fefd5c9::t_6a746b32883f8d 985
   s_963f283fefd5c9::t_cd028f62d121ff 983-984
