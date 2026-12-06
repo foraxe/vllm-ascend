@@ -25,5 +25,8 @@ vllm_ascend/ops/fused_moe/prepare_finalize.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_7c001848052897": 493
   }
 }
