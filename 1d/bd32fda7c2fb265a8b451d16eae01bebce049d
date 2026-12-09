@@ -24,5 +24,15 @@ vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_1954215b913ee6": 582,
+    "t_1f77e3b4a0c5a1": 582,
+    "t_2abe704c1e6406": 582,
+    "t_54c08d4fa2c3ba": 582,
+    "t_8a3898b1571605": 582,
+    "t_9ff31d0eaef0af": 582,
+    "t_a1e8415e9cfcfb": 582,
+    "t_dcba34efe163e6": 582
   }
 }
