@@ -22,5 +22,9 @@ vllm_ascend/attention/context_parallel/dsa_v41_cp.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_37a2c333e22c6f": 579,
+    "t_9c195bf5eb1ee4": 579
   }
 }
