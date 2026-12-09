@@ -17,5 +17,10 @@ vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_5c015f75fbc077": 582,
+    "t_91716fa0330698": 582,
+    "t_d1412989c40120": 582
   }
 }
