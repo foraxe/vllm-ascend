@@ -17,5 +17,8 @@ release_notes/fragments/22502.yaml
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_5048806f3cd47a": 579
   }
 }
