@@ -23,6 +23,9 @@ vllm_ascend/models/deepseek_v41/cache_config.py
     }
   },
   "trace_turns": {
-    "t_3225aa2ef9bf41": 549
+    "t_3225aa2ef9bf41": 549,
+    "t_69e57c79d330ba": 579,
+    "t_d22441f4da42bc": 579,
+    "t_d8e36b706dd1a1": 579
   }
 }
