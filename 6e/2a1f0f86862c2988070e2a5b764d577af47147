@@ -15,8 +15,11 @@ vllm_ascend/attention/dsa_v41.py
   s_480f842b4b95f0::t_5b879833bc6403 32,517,535,537,551-556,573-575,587-595,619,655,690,981,987,1005,1011,1037,1062-1066,1071,1078
 vllm_ascend/core/kv_cache_config_builder.py
   s_480f842b4b95f0::t_c1e706de620b9d 139
+  s_480f842b4b95f0::t_e311daf8bd9a42 167-169
 vllm_ascend/models/deepseek_v41/cache_config.py
   s_480f842b4b95f0::t_4acfc088e2476c 52-53,55,58-60,62-65,72,75-80,83,87,97,116,228,259,282,302,329,376,381,383,390,413-416,431-433,435,451
+  s_480f842b4b95f0::t_390c18472d50e9 344-345
+  s_480f842b4b95f0::t_e315ebe9604e02 278
 vllm_ascend/worker/v2/attn_utils.py
   s_480f842b4b95f0::t_7e6b29fb11945a 873,879,897,908,910-911,917,919,1267,1277
 ---
@@ -34,5 +37,15 @@ vllm_ascend/worker/v2/attn_utils.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_23187e98aaa32a": 579,
+    "t_390c18472d50e9": 579,
+    "t_3f459a68222b86": 579,
+    "t_9a19763d1e9e57": 579,
+    "t_9ab49a9343c44c": 579,
+    "t_bbc61841a9c157": 579,
+    "t_e311daf8bd9a42": 579,
+    "t_e315ebe9604e02": 579
   }
 }
