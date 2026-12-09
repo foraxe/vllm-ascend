@@ -27,5 +27,9 @@ tests/ut/test_ascend_config.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_b88305d6ee19bc": 579,
+    "t_b8c2042d9750a8": 579
   }
 }
