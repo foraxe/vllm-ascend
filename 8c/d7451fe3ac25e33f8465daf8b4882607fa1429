@@ -17,5 +17,9 @@ vllm_ascend/worker/v2/attn_utils.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_d3d8adc12beeec": 579,
+    "t_dbf7872f75c395": 579
   }
 }
